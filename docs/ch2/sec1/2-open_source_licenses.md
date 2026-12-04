@@ -90,7 +90,7 @@ copyleft 的效力范围被限定在文件的边界或库的边界内。
 | `GPL-2.0-only` | 无明文专利条款（FSF 主张含隐含许可）；与 `Apache-2.0` 不兼容 | Linux 内核、Git |
 | `GPL-2.0-or-later` | 允许按后续版本使用 | VLC、部分 GNU 工具 |
 | `GPL-3.0-only` / `GPL-3.0-or-later` | 明文专利授权、反 Tivoization、终止与补救条款；与 `Apache-2.0` 兼容 | Bash、GIMP |
-| `AGPL-3.0-only` / `AGPL-3.0-or-later` | 在 GPLv3 基础上增加**第 13 条网络交互条款** | Nextcloud（`AGPL-3.0-or-later`）、Grafana（历史版本） |
+| `AGPL-3.0-only` / `AGPL-3.0-or-later` | 在 GPLv3 基础上增加**第 13 条网络交互条款** | Nextcloud（`AGPL-3.0-or-later`）、Grafana（`AGPL-3.0-only`，2021 年起） |
 
 !!! tip "`only` 与 `or-later` 必须逐个项目确认"
 

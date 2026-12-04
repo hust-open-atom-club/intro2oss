@@ -102,7 +102,7 @@
     开源许可证是**有法律效力的授权**，违反其条件即失去授权，构成版权侵权。国际上有若干具有代表性的判例：
 
     - **Jacobsen v. Katzer（2008，美国）**：法院确认开源许可证的署名等条件属于**可执行的许可条件**，违反条件即丧失许可，而不只是合同违约。这一判决确立了开源许可证的可执行性。
-    - **Artifex v. Hancom（2017，美国）**：围绕 Ghostscript 的 `AGPL` 义务达成和解，明确了 AGPL 在商业产品中的实际约束力。
+    - **Artifex v. Hancom（2017，美国）**：围绕 Ghostscript 的 `AGPL` 义务，法院于 2017 年 4 月驳回被告的撤诉动议，认定 AGPL 可作为合同执行；同年 12 月双方宣布和解（[Wilson Sonsini 案例分析](https://www.wsgr.com/en/insights/court-ruling-supports-contractual-and-statutory-enforcement-of-open-source-software-licenses.html)，[Artifex 公告](https://www.artifex.com/blog/artifex-and-hancom-reach-settlement-over-ghostscript-open-source-dispute)）。
     - **BusyBox 系列诉讼（2007 年起，美国）**：多起针对未履行 GPL 义务的厂商的诉讼，最终多以公开源码并和解告终，成为企业使用 GPL 组件的经典警示。
     - **数字天堂案（2019，中国）** 与 **"不乱买"案（2021，中国）**：中国法院认可了 GPL 系列许可证的约束力，确认违反开源许可条件构成侵权。
 
@@ -174,7 +174,7 @@ graph LR
 
 **许可证与生态层面**
 
-- **木兰（MulanPSL-2.0）** 是中国首个获得 OSI 批准、由基金会主导的开源许可证；
+- **木兰（MulanPSL-2.0）** 是中国首个获得 OSI 批准的开源许可证（2020 年 2 月批准），木兰许可证族已于 2026 年 6 月捐赠给开放原子开源基金会；
 - **开放原子开源基金会**于 2020 年 6 月成立，托管 OpenHarmony、openEuler 等一批项目；
 - 国内社区组织（如[开源社](https://kaiyuanshe.cn/)）在持续推广开源文化与合规知识。
 
