@@ -102,7 +102,7 @@
     开源许可证是**有法律效力的授权**，违反其条件即失去授权，构成版权侵权。国际上有若干具有代表性的判例：
 
     - **Jacobsen v. Katzer（2008，美国）**：法院确认开源许可证的署名等条件属于**可执行的许可条件**，违反条件即丧失许可，而不只是合同违约。这一判决确立了开源许可证的可执行性。
-    - **Artifex v. Hancom（2017，美国）**：围绕 Ghostscript 的 `AGPL` 义务，法院于 2017 年 4 月驳回被告的撤诉动议，认定 AGPL 可作为合同执行；同年 12 月双方宣布和解（[Wilson Sonsini 案例分析](https://www.wsgr.com/en/insights/court-ruling-supports-contractual-and-statutory-enforcement-of-open-source-software-licenses.html)，[Artifex 公告](https://www.artifex.com/blog/artifex-and-hancom-reach-settlement-over-ghostscript-open-source-dispute)）。
+    - **Artifex v. Hancom（2017，美国）**：围绕 Ghostscript 的 `GPL` 义务，被告辩称未经签署的 GPL 不构成合同；法院于 2017 年 4 月驳回其撤诉动议，认定原告已充分主张合同的存在，合同违约请求可以进入实体审理。这是程序阶段的裁定，并非对责任的终局判决；同年 12 月双方宣布和解（[法院裁定](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_16-cv-06982/pdf/USCOURTS-cand-3_16-cv-06982-0.pdf)、[Wilson Sonsini 案例分析](https://www.wsgr.com/en/insights/court-ruling-supports-contractual-and-statutory-enforcement-of-open-source-software-licenses.html)、[Artifex 公告](https://www.artifex.com/blog/artifex-and-hancom-reach-settlement-over-ghostscript-open-source-dispute)）。
     - **BusyBox 系列诉讼（2007 年起，美国）**：多起针对未履行 GPL 义务的厂商的诉讼，最终多以公开源码并和解告终，成为企业使用 GPL 组件的经典警示。
     - **数字天堂案（2019，中国）** 与 **"不乱买"案（2021，中国）**：中国法院认可了 GPL 系列许可证的约束力，确认违反开源许可条件构成侵权。
 
