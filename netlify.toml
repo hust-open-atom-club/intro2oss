@@ -1,0 +1,10 @@
+[build]
+  publish = "site"
+  # 只构建 PR 预览，正式站点由 GitHub Pages 发布。
+  ignore = 'test "$CONTEXT" != deploy-preview'
+
+[context.deploy-preview]
+  command = "mkdocs build"
+
+[context.deploy-preview.environment]
+  PYTHON_VERSION = "3.13"
